@@ -93,6 +93,9 @@ button.green{
   margin-top: 0.25em;
   margin-bottom: 0.25em;
 }
+div.content{
+  margin-left: 10%;
+}
 .l-box {
     padding: 1em;
 }
@@ -177,22 +180,38 @@ p.content{
   display: block;
 }
 /* End of wrapper*/
-@media (min-width: 48em) {
-    .sidebar {
-      padding-top: 5%;
-      position: fixed;
-      top: 0;
-      bottom: 0;
-    }
-    div.content{
-      margin-left: 30%;
-    }
-    footer {
-      width: 48%;
-    }
-    .banner{
-      text-align: center;
-    }
+@media screen and (max-width: 35.5em){
+  h2{
+    font-size: 32px;
+  }
+}
+@media screen and (max-width: 80em){
+  h1{
+    font-size: 45px;
+  }
+}
+@media screen and (min-width: 48em){
+  h2{
+    margin-left: 0%;
+  }
+  h3{
+    margin-left: 0%;
+  }
+  .sidebar {
+    padding-top: 5%;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+  }
+  div.content{
+    margin-left: 35%;
+  }
+  footer {
+    width: 48%;
+  }
+  .banner{
+    text-align: center;
+  }
 }
 @media screen and (max-width: 568px) {
   .mobile-hide {
