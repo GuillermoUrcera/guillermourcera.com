@@ -94,7 +94,7 @@ button.green{
   margin-bottom: 0.25em;
 }
 div.content{
-  margin-left: 10%;
+  margin-left: 1%;
 }
 .l-box {
     padding: 1em;
@@ -233,10 +233,7 @@ p.content{
     display: none;
   }
 }
-@media
-only screen and (max-width: 760px),
-(min-device-width: 768px) and (max-device-width: 1024px)  {
-
+@media only screen and (max-width: 760px), (min-device-width: 768px) and (max-device-width: 1024px)  {
 	/* Force table to not be like tables anymore */
 	table, thead, tbody, th, td, tr {
 		display: block;
