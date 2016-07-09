@@ -103,6 +103,9 @@ div.content{
 .s-box{
   padding: 1%;
 }
+span.nowrap {
+  white-space: nowrap ;
+}
 p.content{
   padding-right: 10%;
 }
