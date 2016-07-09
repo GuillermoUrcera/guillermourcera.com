@@ -68,19 +68,6 @@ img.logo{
   bottom: 0;
   height: 50px;
 }
-.topborder{
-  border-top-style: solid;
-  border-color: rgb(200, 200, 200);
-  border-width: 1px;
-}
-.banner{
-  text-align: left;
-}
-.sidebar {
-  padding-top: 1%;
-  background: #04ABDA;
-  color: #fff;
-}
 img.img-circle {
   border-radius: 50em;
   width: 250px;
@@ -96,6 +83,19 @@ button.green{
 }
 div.content{
   margin-left: 1%;
+}
+.topborder{
+  border-top-style: solid;
+  border-color: rgb(200, 200, 200);
+  border-width: 1px;
+}
+.banner{
+  text-align: left;
+}
+.sidebar {
+  padding-top: 1%;
+  background: #04ABDA;
+  color: #fff;
 }
 .l-box {
     padding: 1em;
@@ -220,6 +220,15 @@ p.content{
     margin: 10px auto 5px 20px;
     width: 28%;
     display: none;
+  }
+  img.img-circle {
+    width: 100px;
+  }
+  h1{
+    font-size: 35px;
+  }
+  h2{
+    font-size: 25px;
   }
 }
 @media screen and (min-width: 568px) {
