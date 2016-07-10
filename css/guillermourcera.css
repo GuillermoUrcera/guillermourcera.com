@@ -1,3 +1,9 @@
+/*Colors
+Blue: #4792A7
+Orange: #FFB468
+Green: #4FC272
+*/
+
 html{
   position: relative;
   min-height: 100%;
@@ -19,7 +25,7 @@ h1{
 h2{
   font-family: 'Shrikhand', cursive;
   font-size: 40px;
-  color: #FF8100;
+  color: #FFB468;
   margin-left: -15%;
 }
 h3{
@@ -54,7 +60,7 @@ th{
   text-align: center;
 }
 table{
-  width: 135%
+  width: 100%;
 }
 footer {
   text-align: center;
@@ -75,11 +81,12 @@ img.img-circle {
   margin: 2%;
 }
 button.green{
-  background: #00E645;
-  height: 2em;
-  margin-top: 0.25em;
+  background: #4FC272;
+  height: 1px;
+  padding-bottom: 1.8em;
   margin-bottom: 0.25em;
-  width: 135px;
+  width: 100px;
+  font-size: 70%;
 }
 div.content{
   margin-left: 1%;
@@ -93,13 +100,9 @@ div.language{
   border-color: rgb(200, 200, 200);
   border-width: 1px;
 }
-.banner{
-  text-align: left;
-  padding-left: 5%;
-}
 .sidebar {
   padding-top: 1%;
-  background: #04ABDA;
+  background: #4792A7;
   color: #fff;
 }
 .l-box {
@@ -134,7 +137,7 @@ p.content{
   -webkit-font-smoothing: antialiased; /* webkit text rendering fix */
 }
 .wrapper .tooltip {
-  background: #00E645;
+  background: #4FC272;
   bottom: 150%;
   color: #fff;
   display: block;
@@ -173,7 +176,7 @@ p.content{
 .wrapper .tooltip:after {
   border-left: solid transparent 10px;
   border-right: solid transparent 10px;
-  border-top: solid #00E645 10px;
+  border-top: solid #4FC272 10px;
   bottom: -10px;
   content: " ";
   height: 0;
@@ -234,6 +237,12 @@ p.content{
   }
   div.language{
     right: 10px;
+  }
+}
+@media screen and (max-width: 48em){
+  .banner{
+    text-align: left;
+    padding-left: 5%;
   }
 }
 @media screen and (max-width: 1075px){
