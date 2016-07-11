@@ -1,7 +1,7 @@
 /*Colors
-Blue: #4792A7
-Orange: #FFB468
-Green: #4FC272
+Blue: #4484CE
+Orange: #FFA81E
+Green: #5C4ED4
 */
 
 html{
@@ -19,13 +19,13 @@ h1{
   font-family: 'Open Sans', sans-serif;
   font-weight: 800;
   font-style: italic;
-  font-size: 55px;
+  font-size: 50px;
   text-transform: uppercase;
 }
 h2{
   font-family: 'Shrikhand', cursive;
   font-size: 40px;
-  color: #FFB468;
+  color: #FFA81E;
   margin-left: -15%;
 }
 h3{
@@ -81,7 +81,8 @@ img.img-circle {
   margin: 2%;
 }
 button.green{
-  background: #4FC272;
+  background: #5C4ED4;
+  color: white;
   height: 1px;
   padding-bottom: 1.8em;
   margin-bottom: 0.25em;
@@ -102,7 +103,7 @@ div.language{
 }
 .sidebar {
   padding-top: 1%;
-  background: #4792A7;
+  background: #4484CE;
   color: #fff;
 }
 .l-box {
@@ -137,7 +138,7 @@ p.content{
   -webkit-font-smoothing: antialiased; /* webkit text rendering fix */
 }
 .wrapper .tooltip {
-  background: #4FC272;
+  background: #5C4ED4;
   bottom: 150%;
   color: #fff;
   display: block;
@@ -176,7 +177,7 @@ p.content{
 .wrapper .tooltip:after {
   border-left: solid transparent 10px;
   border-right: solid transparent 10px;
-  border-top: solid #4FC272 10px;
+  border-top: solid #5C4ED4 10px;
   bottom: -10px;
   content: " ";
   height: 0;
@@ -202,9 +203,9 @@ p.content{
   display: block;
 }
 /* End of wrapper*/
-@media screen and (max-width: 80em){
+@media screen and (max-width: 100em){
   h1{
-    font-size: 45px;
+    font-size: 35px;
   }
 }
 @media only screen and (max-width: 65em){
@@ -239,15 +240,23 @@ p.content{
     right: 10px;
   }
 }
-@media screen and (max-width: 48em){
+@media screen and (max-width: 64em){
+  h1{
+    font-size: 25px;
+  }
+}
+@media screen and (max-width: 80em), (max-height: 48em){
+  img.img-circle {
+    width: 150px;
+  }
+}
+@media screen and (max-width: 48em), (max-height: 48em){
+  h1{
+    font-size: 35px;
+  }
   .banner{
     text-align: left;
     padding-left: 5%;
-  }
-}
-@media screen and (max-width: 1075px){
-  img.img-circle {
-    width: 200px;
   }
 }
 @media screen and (max-width: 568px) {
@@ -261,9 +270,6 @@ p.content{
   }
   img.img-circle {
     width: 100px;
-  }
-  h1{
-    font-size: 35px;
   }
   h2{
     font-size: 25px;
