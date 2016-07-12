@@ -237,7 +237,7 @@ p.content{
     text-align: center;
   }
   div.language{
-    right: 10px;
+    right: 50px;
   }
 }
 @media screen and (max-width: 64em){
