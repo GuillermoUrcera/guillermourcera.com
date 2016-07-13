@@ -321,10 +321,4 @@ p.content{
 		padding-right: 10px;
 		white-space: nowrap;
 	}
-  td:nth-child(even) {background-color: rgb(240, 240, 240);}
-  td:nth-of-type(1):before {content: "Item"; text-align: center;}
-	td:nth-of-type(2):before { content: "Description"; text-align: center;}
-	td:nth-of-type(3):before { content: "Language"; text-align: center;}
-  td:nth-of-type(4):before {content: "Type"; text-align: center;}
-	td:nth-of-type(5):before {content: "Downloads"; text-align: center;}
 }
