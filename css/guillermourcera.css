@@ -291,6 +291,7 @@ p.content{
 		display: block;
 	}
   table{
+    width: 95%;
     padding-bottom: 50px;
     padding-left: 30px;
     padding-right: 2%;
