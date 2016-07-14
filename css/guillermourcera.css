@@ -291,8 +291,9 @@ p.content{
 		display: block;
 	}
   table{
+    width: 90%;
     padding-bottom: 50px;
-    padding-left: 30px;
+    padding-left: 10px;
     padding-right: 2%;
   }
 	/* Hide table headers (but not display: none;, for accessibility) */
