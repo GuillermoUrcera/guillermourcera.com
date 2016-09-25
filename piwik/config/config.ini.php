@@ -10,7 +10,7 @@ tables_prefix = "piwik_"
 [General]
 salt = "e68620c5d7d1b6367ffcffa0dbdb7400"
 trusted_hosts[] = "guillermourcera.com"
-
+trusted_hosts[] = "192.168.1.42"
 [PluginsInstalled]
 PluginsInstalled[] = "Diagnostics"
 PluginsInstalled[] = "Login"
