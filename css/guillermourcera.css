@@ -78,7 +78,9 @@ img.img-circle {
   border-radius: 50em;
   width: 250px;
   width: 100%
-  margin: 2%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
 button.green{
   background: #5C4ED4;
@@ -105,6 +107,7 @@ div.language{
   padding-top: 1%;
   background: #4484CE;
   color: #fff;
+  text-align: center;
 }
 .l-box {
     padding: 1em;
