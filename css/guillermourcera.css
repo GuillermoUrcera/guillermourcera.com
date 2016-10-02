@@ -15,6 +15,10 @@ html, body {
 p{
   font-family: 'Open Sans', sans-serif;
 }
+a.button{
+  text-decoration: none;
+  color: white;
+}
 h1{
   font-family: 'Open Sans', sans-serif;
   font-weight: 800;
@@ -73,6 +77,9 @@ footer {
 img.logo{
   bottom: 0;
   height: 50px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
 img.img-circle {
   border-radius: 50em;
