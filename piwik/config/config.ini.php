@@ -12,6 +12,14 @@ salt = "e68620c5d7d1b6367ffcffa0dbdb7400"
 trusted_hosts[] = "guillermourcera.com"
 trusted_hosts[] = "192.168.1.42"
 
+[mail]
+transport = "smtp"
+port = 465
+host = "smtp.gmail.com"
+username = "g.urcera.martin@gmail.com"
+password = "dmC4Kub83wyGXbZC7Kkw"
+encryption = "ssl"
+
 [Plugins]
 Plugins[] = "CorePluginsAdmin"
 Plugins[] = "CoreAdminHome"
@@ -70,8 +78,7 @@ Plugins[] = "Heartbeat"
 Plugins[] = "Intl"
 Plugins[] = "ProfessionalServices"
 Plugins[] = "UserId"
-Plugins[] = "Bandwidth"
-Plugins[] = "ClickHeat"
+Plugins[] = "CustomPiwikJs"
 Plugins[] = "ModernGreen"
 Plugins[] = "SecurityInfo"
 
@@ -136,6 +143,5 @@ PluginsInstalled[] = "UserId"
 PluginsInstalled[] = "SecurityInfo"
 PluginsInstalled[] = "Vale"
 PluginsInstalled[] = "ModernGreen"
-PluginsInstalled[] = "ClickHeat"
-PluginsInstalled[] = "Bandwidth"
+PluginsInstalled[] = "CustomPiwikJs"
 
