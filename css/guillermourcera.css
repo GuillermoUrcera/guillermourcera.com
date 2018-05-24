@@ -54,7 +54,7 @@ h5{
 th, td {
     padding: 20px;
     font-family: 'Open Sans', sans-serif;
-    text-align: justify;
+    text-align: left;
     vertical-align: text-top;
 }
 td.center{
